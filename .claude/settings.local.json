@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.waveshare.net)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.waveshare.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "PowerShell(New-Item *)",
+      "PowerShell(Copy-Item *)",
+      "PowerShell(powershell -ExecutionPolicy Bypass -File \"C:\\\\code\\\\cc_mate\\\\release\\\\sync.ps1\")",
+      "PowerShell(pip install *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(gh *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\" --version)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\Git\\\\cmd;\" + $env:PATH; Set-Location C:\\\\code\\\\cc_mate; git status 2>&1; echo \"===\"; Test-Path .gitignore)",
+      "PowerShell(git *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(git add *)"
+    ]
+  }
+}

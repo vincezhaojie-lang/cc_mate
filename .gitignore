@@ -1,0 +1,28 @@
+# Arduino build output
+firmware/cc_mate/build/
+firmware/cc_mate/.build/
+*.elf
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vendor demo (厂商样例程序)
+firmware/cc_mate/docs/ESP32-S3-RLCD-4.2-Demo/
+firmware/cc_mate/docs/*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
